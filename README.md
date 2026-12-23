@@ -1,4 +1,4 @@
-![Brewly Case Study Banner](banner.jpg)
+![Brewly Case Study Banner](assets/banner.jpg)
 
 # Brewly — Mobile Coffee Shop UI/UX Case Study
 
@@ -13,10 +13,10 @@ A warm, end-to-end mobile coffee ordering experience designed in Figma, covering
 ### Screen Previews
 | Flow | Screens |
 | :--- | :--- |
-| Onboarding & Auth | ![Welcome](Welcome.png) ![Sign In](SignIn.png) |
-| Discovery & Menu | ![Home Screen](Home_Screen.png) ![Menu](Menu.png) ![Product Detail](Product_Detail.png) |
-| Cart & Checkout | ![Cart](Cart.png) ![Checkout](Checkout.png) |
-| Order & Account | ![Order Placed](Order_Placed.png) ![Order Tracking](Order_Tracking.png) ![Profile](Profile.png) |
+| Onboarding & Auth | ![Welcome](assets/Welcome.png) ![Sign In](assets/SignIn.png) |
+| Discovery & Menu | ![Home Screen](assets/Home_Screen.png) ![Menu](assets/Menu.png) ![Product Detail](assets/Product_Detail.png) |
+| Cart & Checkout | ![Cart](assets/Cart.png) ![Checkout](assets/Checkout.png) |
+| Order & Account | ![Order Placed](assets/Order_Placed.png) ![Order Tracking](assets/Order_Tracking.png) ![Profile](assets/Profile.png) |
 
 ## Design Highlights
 - **Visual System:** Espresso brown accents, cream backgrounds, and clear pill/card hierarchy.
