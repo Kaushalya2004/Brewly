@@ -24,6 +24,6 @@ A warm, end-to-end mobile coffee ordering experience designed in Figma, covering
 - **Post-Order Clarity:** Order confirmation (`#BR-2481`) and step-by-step delivery tracking.
 
 ## Links
-- **Figma Prototype:** *In progress — interactive flow coming soon*
+- **Figma Prototype:** [View Interactive Prototype](https://www.figma.com/proto/EmJQnVBp7XG7cJZw7MmZPj/2024-ICTS-077_Brewly?node-id=1-3&p=f&viewport=-70%2C317%2C0.13&t=FKqi73KG3ZvQcTSL-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1%3A3&page-id=1%3A2)
 - **GitHub:** [github.com/Kaushalya2004](https://github.com/Kaushalya2004)
 - **LinkedIn:** [linkedin.com/in/kaushalya2004](https://www.linkedin.com/in/kaushalya2004)
